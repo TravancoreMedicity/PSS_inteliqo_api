@@ -1024,7 +1024,8 @@ module.exports = {
             shft_desc,
             shift_duration_in_min,
             night_off_flag,
-            shft_duty_day
+            shft_duty_day,
+            shft_cross_day
             from  punch_master
             left join hrm_emp_master on hrm_emp_master.em_id=punch_master.emp_id
             left join hrm_shift_mast on hrm_shift_mast.shft_slno=punch_master.shift_id
